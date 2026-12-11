@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-obsidian: #0f1115;
+  --color-obsidian-card: #181b22;
+  --color-obsidian-elevated: #1f232d;
+  --color-gold: #d4af37;
+  --color-gold-bright: #e8c967;
+  --color-gold-muted: #9a7e28;
+  --color-parchment: #e8e0cf;
+  --color-parchment-muted: #a69e8e;
+  --font-serif: var(--font-cinzel), Georgia, serif;
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  background-color: #0f1115;
+  color: #e8e0cf;
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  min-height: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -15%, rgba(212, 175, 55, 0.08), transparent 65%),
+    radial-gradient(ellipse 60% 40% at 85% 95%, rgba(120, 42, 42, 0.06), transparent 70%);
+  background-attachment: fixed;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-cinzel), Georgia, serif;
+}
+
+/* Custom gothic scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f1115;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2b303d;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #d4af37;
+}
+
+/* Ornamental card surface */
+.gothic-card {
+  background: linear-gradient(180deg, rgba(28, 32, 41, 0.95) 0%, rgba(24, 27, 34, 0.98) 100%);
+  border: 1px solid rgba(212, 175, 55, 0.16);
+  box-shadow:
+    0 12px 32px -12px rgba(0, 0, 0, 0.75),
+    inset 0 1px 0 rgba(255, 255, 255, 0.03);
+}
+
+.gothic-card-hover {
+  transition: transform 200ms ease, border-color 200ms ease, box-shadow 200ms ease;
+}
+
+.gothic-card-hover:hover {
+  border-color: rgba(212, 175, 55, 0.45);
+  box-shadow:
+    0 18px 40px -14px rgba(0, 0, 0, 0.85),
+    0 0 24px -8px rgba(212, 175, 55, 0.22);
+  transform: translateY(-2px);
+}
+
+.gothic-divider {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(212, 175, 55, 0.35) 25%,
+    rgba(212, 175, 55, 0.65) 50%,
+    rgba(212, 175, 55, 0.35) 75%,
+    transparent 100%
+  );
+}
+
+/* Leaflet Dark Fantasy Theme Overrides */
+.leaflet-container {
+  background: #0a0c10 !important;
+  font-family: var(--font-inter), system-ui, sans-serif !important;
+}
+
+.leaflet-control-zoom {
+  border: 1px solid rgba(212, 175, 55, 0.3) !important;
+  border-radius: 0.5rem !important;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.7) !important;
+}
+
+.leaflet-control-zoom a {
+  background-color: #181b22 !important;
+  color: #e8e0cf !important;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.2) !important;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+
+.leaflet-control-zoom a:hover {
+  background-color: #242935 !important;
+  color: #d4af37 !important;
+}
+
+.leaflet-control-attribution {
+  display: none !important;
+}
+
+.custom-map-pin-wrapper {
+  background: transparent !important;
+  border: none !important;
+}
+
+.map-edit-cursor,
+.map-edit-cursor .leaflet-grab {
+  cursor: crosshair !important;
+}
